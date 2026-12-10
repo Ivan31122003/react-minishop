@@ -1,0 +1,23 @@
+.productCard {
+  border-radius: 10px;
+  padding: 10px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+
+  &__category {
+    margin-bottom: 10px;
+  }
+
+  &__title {
+    margin-bottom: 20px;
+  }
+
+  &__description {
+    margin-bottom: 10px;
+  }
+
+  &__price {
+    margin-bottom: 10px;
+  }
+}

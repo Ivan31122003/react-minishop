@@ -1,0 +1,26 @@
+.mainLayout {
+  width: 100%;
+  height: 100%;
+  background-color: #ccc;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid black;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+
+  &__right {
+    display: flex;
+    gap: 15px;
+  }
+}
+
+.outlet {
+  margin: 40px auto;
+  width: 1000px;
+  flex: 1;
+}
